@@ -2,17 +2,17 @@
   "athlete_id": 448437,
   "name": "Richard CLEGG",
   "profile_url": "https://www.parkrun.org.uk/parkrunner/448437/all/",
-  "fetched_at": "2026-10-31T11:00:04+00:00",
-  "total_parkruns": 261,
+  "fetched_at": "2026-11-15T22:00:04+00:00",
+  "total_parkruns": 263,
   "distinct_events": 132,
   "latest_run": {
-    "event": "Wilmslow",
-    "date": "2026-10-31",
-    "run_number": "532",
-    "position": "349",
-    "time": "55:15",
-    "time_seconds": 3315,
-    "age_grade": "25.28%",
+    "event": "Peel",
+    "date": "2026-11-14",
+    "run_number": "251",
+    "position": "568",
+    "time": "49:04",
+    "time_seconds": 2944,
+    "age_grade": "28.46%",
     "pb": false
   },
   "first_run": {
@@ -38,17 +38,17 @@
   "summary_stats": {
     "Time": {
       "fastest": "28:37",
-      "average": "40:17",
+      "average": "40:23",
       "slowest": "01:09:23"
     },
     "Age Grading": {
       "fastest": "47.61%",
-      "average": "34.83%",
+      "average": "34.76%",
       "slowest": "19.96%"
     },
     "Overall Position": {
       "fastest": "39",
-      "average": "315.27",
+      "average": "318.16",
       "slowest": "1068"
     }
   },
@@ -115,9 +115,9 @@
     }
   ],
   "event_counts": {
-    "Stretford": 38,
+    "Stretford": 39,
     "Bolton": 23,
-    "Peel": 8,
+    "Peel": 9,
     "Worsley Woods": 8,
     "Heaton Park": 7,
     "South Manchester": 6,
@@ -249,6 +249,26 @@
     "Żary": 1
   },
   "results": [
+    {
+      "event": "Peel",
+      "date": "2026-11-14",
+      "run_number": "251",
+      "position": "568",
+      "time": "49:04",
+      "time_seconds": 2944,
+      "age_grade": "28.46%",
+      "pb": false
+    },
+    {
+      "event": "Stretford",
+      "date": "2026-11-07",
+      "run_number": "477",
+      "position": "822",
+      "time": "56:31",
+      "time_seconds": 3391,
+      "age_grade": "24.71%",
+      "pb": false
+    },
     {
       "event": "Wilmslow",
       "date": "2026-10-31",
