@@ -2,17 +2,17 @@
   "athlete_id": 448437,
   "name": "Richard CLEGG",
   "profile_url": "https://www.parkrun.org.uk/parkrunner/448437/all/",
-  "fetched_at": "2026-11-21T12:00:04+00:00",
-  "total_parkruns": 264,
-  "distinct_events": 132,
+  "fetched_at": "2026-11-28T11:00:04+00:00",
+  "total_parkruns": 265,
+  "distinct_events": 133,
   "latest_run": {
-    "event": "Worsley Woods",
-    "date": "2026-11-21",
-    "run_number": "671",
-    "position": "434",
-    "time": "52:28",
-    "time_seconds": 3148,
-    "age_grade": "26.62%",
+    "event": "Millom",
+    "date": "2026-11-28",
+    "run_number": "446",
+    "position": "43",
+    "time": "52:56",
+    "time_seconds": 3176,
+    "age_grade": "26.39%",
     "pb": false
   },
   "first_run": {
@@ -38,17 +38,17 @@
   "summary_stats": {
     "Time": {
       "fastest": "28:37",
-      "average": "40:26",
+      "average": "40:28",
       "slowest": "01:09:23"
     },
     "Age Grading": {
       "fastest": "47.61%",
-      "average": "34.73%",
+      "average": "34.70%",
       "slowest": "19.96%"
     },
     "Overall Position": {
       "fastest": "39",
-      "average": "318.60",
+      "average": "317.56",
       "slowest": "1068"
     }
   },
@@ -200,6 +200,7 @@
     "Marple": 1,
     "Mauerweg": 1,
     "Medina I.O.W.": 1,
+    "Millom": 1,
     "Northampton": 1,
     "Northwich": 1,
     "Nova Prestatyn": 1,
@@ -249,6 +250,16 @@
     "Żary": 1
   },
   "results": [
+    {
+      "event": "Millom",
+      "date": "2026-11-28",
+      "run_number": "446",
+      "position": "43",
+      "time": "52:56",
+      "time_seconds": 3176,
+      "age_grade": "26.39%",
+      "pb": false
+    },
     {
       "event": "Worsley Woods",
       "date": "2026-11-21",

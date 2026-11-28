@@ -1,10 +1,10 @@
 # parkrun summary — Richard CLEGG (A448437)
 
-Updated: 2026-11-21T12:00:04+00:00
+Updated: 2026-11-28T11:00:04+00:00
 
-- Total parkruns: **264**
-- Different events: **132**
-- Latest: Worsley Woods on 2026-11-21 in 52:28 (position 434, age grade 26.62%)
+- Total parkruns: **265**
+- Different events: **133**
+- Latest: Millom on 2026-11-28 in 52:56 (position 43, age grade 26.39%)
 - First: Bolton on 2013-03-02 in 28:37
 - Personal best: 28:37 at Bolton on 2013-03-02
 
@@ -97,6 +97,7 @@ Updated: 2026-11-21T12:00:04+00:00
 | Marple | 1 |
 | Mauerweg | 1 |
 | Medina I.O.W. | 1 |
+| Millom | 1 |
 | Northampton | 1 |
 | Northwich | 1 |
 | Nova Prestatyn | 1 |
