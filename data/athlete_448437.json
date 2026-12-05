@@ -2,17 +2,17 @@
   "athlete_id": 448437,
   "name": "Richard CLEGG",
   "profile_url": "https://www.parkrun.org.uk/parkrunner/448437/all/",
-  "fetched_at": "2026-11-28T11:00:04+00:00",
-  "total_parkruns": 265,
+  "fetched_at": "2026-12-05T11:00:04+00:00",
+  "total_parkruns": 266,
   "distinct_events": 133,
   "latest_run": {
-    "event": "Millom",
-    "date": "2026-11-28",
-    "run_number": "446",
-    "position": "43",
-    "time": "52:56",
-    "time_seconds": 3176,
-    "age_grade": "26.39%",
+    "event": "Bolton",
+    "date": "2026-12-05",
+    "run_number": "726",
+    "position": "236",
+    "time": "1:01:28",
+    "time_seconds": 3688,
+    "age_grade": "22.72%",
     "pb": false
   },
   "first_run": {
@@ -38,17 +38,17 @@
   "summary_stats": {
     "Time": {
       "fastest": "28:37",
-      "average": "40:28",
+      "average": "40:33",
       "slowest": "01:09:23"
     },
     "Age Grading": {
       "fastest": "47.61%",
-      "average": "34.70%",
+      "average": "34.66%",
       "slowest": "19.96%"
     },
     "Overall Position": {
       "fastest": "39",
-      "average": "317.56",
+      "average": "317.25",
       "slowest": "1068"
     }
   },
@@ -116,7 +116,7 @@
   ],
   "event_counts": {
     "Stretford": 39,
-    "Bolton": 23,
+    "Bolton": 24,
     "Peel": 9,
     "Worsley Woods": 9,
     "Heaton Park": 7,
@@ -250,6 +250,16 @@
     "Żary": 1
   },
   "results": [
+    {
+      "event": "Bolton",
+      "date": "2026-12-05",
+      "run_number": "726",
+      "position": "236",
+      "time": "1:01:28",
+      "time_seconds": 3688,
+      "age_grade": "22.72%",
+      "pb": false
+    },
     {
       "event": "Millom",
       "date": "2026-11-28",
