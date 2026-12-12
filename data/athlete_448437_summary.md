@@ -1,10 +1,10 @@
 # parkrun summary — Richard CLEGG (A448437)
 
-Updated: 2026-12-05T11:00:04+00:00
+Updated: 2026-12-12T11:00:03+00:00
 
-- Total parkruns: **266**
-- Different events: **133**
-- Latest: Bolton on 2026-12-05 in 1:01:28 (position 236, age grade 22.72%)
+- Total parkruns: **267**
+- Different events: **134**
+- Latest: Bowling Park on 2026-12-12 in 53:24 (position 66, age grade 26.15%)
 - First: Bolton on 2013-03-02 in 28:37
 - Personal best: 28:37 at Bolton on 2013-03-02
 
@@ -55,6 +55,7 @@ Updated: 2026-12-05T11:00:04+00:00
 | Ballincollig | 1 |
 | Birkenhead | 1 |
 | Blackpool | 1 |
+| Bowling Park | 1 |
 | Bramhall Park | 1 |
 | Brimstage | 1 |
 | Castle Park | 1 |
