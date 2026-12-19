@@ -1,10 +1,10 @@
 # parkrun summary — Richard CLEGG (A448437)
 
-Updated: 2026-12-12T11:00:03+00:00
+Updated: 2026-12-19T11:00:03+00:00
 
-- Total parkruns: **267**
+- Total parkruns: **268**
 - Different events: **134**
-- Latest: Bowling Park on 2026-12-12 in 53:24 (position 66, age grade 26.15%)
+- Latest: Stretford on 2026-12-19 in 53:29 (position 610, age grade 26.11%)
 - First: Bolton on 2013-03-02 in 28:37
 - Personal best: 28:37 at Bolton on 2013-03-02
 
@@ -12,7 +12,7 @@ Updated: 2026-12-12T11:00:03+00:00
 
 | Event | Times run |
 | --- | ---: |
-| Stretford | 39 |
+| Stretford | 40 |
 | Bolton | 24 |
 | Peel | 9 |
 | Worsley Woods | 9 |

@@ -2,17 +2,17 @@
   "athlete_id": 448437,
   "name": "Richard CLEGG",
   "profile_url": "https://www.parkrun.org.uk/parkrunner/448437/all/",
-  "fetched_at": "2026-12-12T11:00:03+00:00",
-  "total_parkruns": 267,
+  "fetched_at": "2026-12-19T11:00:03+00:00",
+  "total_parkruns": 268,
   "distinct_events": 134,
   "latest_run": {
-    "event": "Bowling Park",
-    "date": "2026-12-12",
-    "run_number": "272",
-    "position": "66",
-    "time": "53:24",
-    "time_seconds": 3204,
-    "age_grade": "26.15%",
+    "event": "Stretford",
+    "date": "2026-12-19",
+    "run_number": "483",
+    "position": "610",
+    "time": "53:29",
+    "time_seconds": 3209,
+    "age_grade": "26.11%",
     "pb": false
   },
   "first_run": {
@@ -38,17 +38,17 @@
   "summary_stats": {
     "Time": {
       "fastest": "28:37",
-      "average": "40:36",
+      "average": "40:39",
       "slowest": "01:09:23"
     },
     "Age Grading": {
       "fastest": "47.61%",
-      "average": "34.63%",
+      "average": "34.59%",
       "slowest": "19.96%"
     },
     "Overall Position": {
       "fastest": "39",
-      "average": "316.31",
+      "average": "317.41",
       "slowest": "1068"
     }
   },
@@ -115,7 +115,7 @@
     }
   ],
   "event_counts": {
-    "Stretford": 39,
+    "Stretford": 40,
     "Bolton": 24,
     "Peel": 9,
     "Worsley Woods": 9,
@@ -251,6 +251,16 @@
     "Żary": 1
   },
   "results": [
+    {
+      "event": "Stretford",
+      "date": "2026-12-19",
+      "run_number": "483",
+      "position": "610",
+      "time": "53:29",
+      "time_seconds": 3209,
+      "age_grade": "26.11%",
+      "pb": false
+    },
     {
       "event": "Bowling Park",
       "date": "2026-12-12",
