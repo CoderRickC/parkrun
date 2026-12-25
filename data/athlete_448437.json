@@ -2,17 +2,17 @@
   "athlete_id": 448437,
   "name": "Richard CLEGG",
   "profile_url": "https://www.parkrun.org.uk/parkrunner/448437/all/",
-  "fetched_at": "2026-12-19T11:00:03+00:00",
-  "total_parkruns": 268,
+  "fetched_at": "2026-12-25T11:00:04+00:00",
+  "total_parkruns": 269,
   "distinct_events": 134,
   "latest_run": {
-    "event": "Stretford",
-    "date": "2026-12-19",
-    "run_number": "483",
-    "position": "610",
-    "time": "53:29",
-    "time_seconds": 3209,
-    "age_grade": "26.11%",
+    "event": "St Helens",
+    "date": "2026-12-25",
+    "run_number": "567",
+    "position": "712",
+    "time": "55:27",
+    "time_seconds": 3327,
+    "age_grade": "25.19%",
     "pb": false
   },
   "first_run": {
@@ -38,17 +38,17 @@
   "summary_stats": {
     "Time": {
       "fastest": "28:37",
-      "average": "40:39",
+      "average": "40:42",
       "slowest": "01:09:23"
     },
     "Age Grading": {
       "fastest": "47.61%",
-      "average": "34.59%",
+      "average": "34.56%",
       "slowest": "19.96%"
     },
     "Overall Position": {
       "fastest": "39",
-      "average": "317.41",
+      "average": "318.87",
       "slowest": "1068"
     }
   },
@@ -144,6 +144,7 @@
     "Keswick": 2,
     "Pennington Flash": 2,
     "Preston": 2,
+    "St Helens": 2,
     "Sutton Manor": 2,
     "Tawd Valley": 2,
     "Warrington": 2,
@@ -227,7 +228,6 @@
     "Sixfields Upton": 1,
     "Skipton": 1,
     "Southport": 1,
-    "St Helens": 1,
     "Stamford Park": 1,
     "Tamworth Castle Grounds": 1,
     "The Fisherman’s Walk": 1,
@@ -251,6 +251,16 @@
     "Żary": 1
   },
   "results": [
+    {
+      "event": "St Helens",
+      "date": "2026-12-25",
+      "run_number": "567",
+      "position": "712",
+      "time": "55:27",
+      "time_seconds": 3327,
+      "age_grade": "25.19%",
+      "pb": false
+    },
     {
       "event": "Stretford",
       "date": "2026-12-19",

@@ -1,10 +1,10 @@
 # parkrun summary — Richard CLEGG (A448437)
 
-Updated: 2026-12-19T11:00:03+00:00
+Updated: 2026-12-25T11:00:04+00:00
 
-- Total parkruns: **268**
+- Total parkruns: **269**
 - Different events: **134**
-- Latest: Stretford on 2026-12-19 in 53:29 (position 610, age grade 26.11%)
+- Latest: St Helens on 2026-12-25 in 55:27 (position 712, age grade 25.19%)
 - First: Bolton on 2013-03-02 in 28:37
 - Personal best: 28:37 at Bolton on 2013-03-02
 
@@ -41,6 +41,7 @@ Updated: 2026-12-19T11:00:03+00:00
 | Keswick | 2 |
 | Pennington Flash | 2 |
 | Preston | 2 |
+| St Helens | 2 |
 | Sutton Manor | 2 |
 | Tawd Valley | 2 |
 | Warrington | 2 |
@@ -124,7 +125,6 @@ Updated: 2026-12-19T11:00:03+00:00
 | Sixfields Upton | 1 |
 | Skipton | 1 |
 | Southport | 1 |
-| St Helens | 1 |
 | Stamford Park | 1 |
 | Tamworth Castle Grounds | 1 |
 | The Fisherman’s Walk | 1 |
