@@ -1,10 +1,10 @@
 # parkrun summary — Richard CLEGG (A448437)
 
-Updated: 2026-12-25T11:00:04+00:00
+Updated: 2026-12-26T11:00:05+00:00
 
-- Total parkruns: **269**
-- Different events: **134**
-- Latest: St Helens on 2026-12-25 in 55:27 (position 712, age grade 25.19%)
+- Total parkruns: **270**
+- Different events: **135**
+- Latest: Wellholme Park on 2026-12-26 in 52:38 (position 401, age grade 26.54%)
 - First: Bolton on 2013-03-02 in 28:37
 - Personal best: 28:37 at Bolton on 2013-03-02
 
@@ -136,6 +136,7 @@ Updated: 2026-12-25T11:00:04+00:00
 | Vicar Water Country Park | 1 |
 | Victoria Embankment | 1 |
 | Watergrove | 1 |
+| Wellholme Park | 1 |
 | Wepre | 1 |
 | Widnes | 1 |
 | Witton | 1 |

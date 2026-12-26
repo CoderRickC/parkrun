@@ -2,17 +2,17 @@
   "athlete_id": 448437,
   "name": "Richard CLEGG",
   "profile_url": "https://www.parkrun.org.uk/parkrunner/448437/all/",
-  "fetched_at": "2026-12-25T11:00:04+00:00",
-  "total_parkruns": 269,
-  "distinct_events": 134,
+  "fetched_at": "2026-12-26T11:00:05+00:00",
+  "total_parkruns": 270,
+  "distinct_events": 135,
   "latest_run": {
-    "event": "St Helens",
-    "date": "2026-12-25",
-    "run_number": "567",
-    "position": "712",
-    "time": "55:27",
-    "time_seconds": 3327,
-    "age_grade": "25.19%",
+    "event": "Wellholme Park",
+    "date": "2026-12-26",
+    "run_number": "290",
+    "position": "401",
+    "time": "52:38",
+    "time_seconds": 3158,
+    "age_grade": "26.54%",
     "pb": false
   },
   "first_run": {
@@ -38,17 +38,17 @@
   "summary_stats": {
     "Time": {
       "fastest": "28:37",
-      "average": "40:42",
+      "average": "40:45",
       "slowest": "01:09:23"
     },
     "Age Grading": {
       "fastest": "47.61%",
-      "average": "34.56%",
+      "average": "34.53%",
       "slowest": "19.96%"
     },
     "Overall Position": {
       "fastest": "39",
-      "average": "318.87",
+      "average": "319.18",
       "slowest": "1068"
     }
   },
@@ -239,6 +239,7 @@
     "Vicar Water Country Park": 1,
     "Victoria Embankment": 1,
     "Watergrove": 1,
+    "Wellholme Park": 1,
     "Wepre": 1,
     "Widnes": 1,
     "Witton": 1,
@@ -251,6 +252,16 @@
     "Żary": 1
   },
   "results": [
+    {
+      "event": "Wellholme Park",
+      "date": "2026-12-26",
+      "run_number": "290",
+      "position": "401",
+      "time": "52:38",
+      "time_seconds": 3158,
+      "age_grade": "26.54%",
+      "pb": false
+    },
     {
       "event": "St Helens",
       "date": "2026-12-25",
